@@ -1,0 +1,1029 @@
+/* ========================================
+   MOBILE RESPONSIVE MEDIA QUERIES
+   Centralized file for all mobile styles
+   ======================================== */
+
+/* Base mobile optimization */
+@media screen and (max-width: 768px) {
+  html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  }
+  
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+}
+
+/* ====================
+   TABLETS & SMALL LAPTOPS
+   (769px - 1024px)
+   ==================== */
+@media screen and (max-width: 1024px) {
+  /* Navbar adjustments */
+  .navbar .brand {
+    font-size: 28px;
+  }
+  
+  .navbar .sub-brand {
+    font-size: 16px;
+  }
+  
+  /* Table container */
+  .table-container {
+    padding: 15px;
+  }
+  
+  /* Favorites grid - 5 columns */
+  .favorites-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+  }
+}
+
+/* ====================
+   TABLETS & LARGE PHONES
+   (481px - 768px)
+   ==================== */
+@media screen and (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    height: auto;
+    min-height: 80px;
+    padding: 12px 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .navbar .brand {
+    font-size: 24px;
+  }
+  
+  .navbar .sub-brand {
+    font-size: 14px;
+  }
+  
+  .nav-controls {
+    gap: 10px;
+    padding-right: 0;
+  }
+  
+  .currency-dropdown,
+  .export-btn {
+    padding: 10px 18px;
+    font-size: 16px;
+  }
+  
+  /* Body padding adjustment */
+  body {
+    padding-top: 90px;
+  }
+  
+  /* Table container */
+  .table-container {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .search-container {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+    position: sticky;
+    left: 0;
+    z-index: 3;
+  }
+
+  .search-input {
+    width: 100%;
+    font-size: 14px;
+    padding: 9px 10px;
+  }
+
+  .search-btn,
+  .clear-search-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .search-results-info {
+    font-size: 13px;
+    position: sticky;
+    left: 0;
+    z-index: 3;
+  }
+  
+  /* Crypto table - horizontal scroll */
+  .crypto-table {
+    min-width: 700px;
+    font-size: 13px;
+  }
+  
+  .crypto-table th,
+  .crypto-table td {
+    padding: 10px 8px;
+  }
+  
+  .crypto-icon {
+    width: 28px;
+    height: 28px;
+  }
+  
+  /* Favorites section */
+  .favorites-section {
+    margin-bottom: 20px;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+  }
+  
+  .favorites-header h3 {
+    font-size: 20px;
+  }
+
+  .favorites-view-toggle-btn {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  
+  /* Favorites grid - 5 columns */
+  .favorites-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+  }
+  
+  .favorite-card {
+    min-height: 130px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    padding: 8px;
+    gap: 5px;
+    align-self: start;
+  }
+  
+  .favorite-icon {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .favorite-name {
+    font-size: 11px;
+  }
+  
+  .favorite-symbol {
+    font-size: 10px;
+  }
+  
+  .favorite-price {
+    font-size: 12px;
+  }
+  
+  .favorite-change {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+  
+  .favorite-rank {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+  
+  .remove-favorite-btn {
+    width: 18px;
+    height: 18px;
+    font-size: 14px;
+  }
+  
+  /* Pagination */
+  .pagination-container {
+    padding: 15px 10px;
+  }
+  
+  .pagination-controls {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .pagination-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+  
+  .page-info {
+    font-size: 14px;
+  }
+  
+  .jump-to-page {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .jump-input {
+    width: 70px;
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  .jump-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  /* Modal - non-crypto only */
+  .modal-content:not(.crypto-modal-content) {
+    max-width: 95%;
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  /* Terms & Conditions Modal */
+  .modal-title {
+    font-size: 22px;
+    padding: 20px 25px 12px 25px;
+  }
+  
+  .modal-body {
+    padding: 20px 25px;
+  }
+  
+  .terms-content h3 {
+    font-size: 18px;
+  }
+  
+  .modal-close {
+    font-size: 28px;
+    width: 36px;
+    height: 36px;
+  }
+  
+  /* Terms modal - better fit on tablets */
+  .modal-overlay:has(.modal-title) {
+    padding: 8px !important;
+    align-items: center;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-content {
+    max-height: 95vh !important;
+    height: auto !important;
+    max-width: 95% !important;
+  }
+  
+  /* Export Modal */
+  .export-modal {
+    max-width: 90%;
+  }
+  
+  .export-modal-header {
+    padding: 20px 24px;
+  }
+  
+  .export-modal-header h2 {
+    font-size: 1.3rem;
+  }
+  
+  .export-modal-content {
+    padding: 24px;
+  }
+}
+
+/* ====================
+   MOBILE PHONES
+   (320px - 480px)
+   ==================== */
+@media screen and (max-width: 480px) {
+  /* Prevent horizontal scroll */
+  html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+  
+  /* Navbar */
+  .navbar {
+    height: auto;
+    min-height: 60px;
+    padding: 8px 12px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  
+  .navbar .brand-container {
+    text-align: left;
+    padding: 0;
+  }
+  
+  .navbar .brand {
+    font-size: 16px;
+  }
+  
+  .navbar .sub-brand {
+    font-size: 10px;
+  }
+  
+  .nav-controls {
+    gap: 8px;
+    padding: 0;
+  }
+  
+  .currency-dropdown,
+  .export-btn {
+    padding: 6px 8px;
+    font-size: 12px;
+    min-width: auto;
+  }
+  
+  .currency-dropdown {
+    padding-right: 28px;
+    background-position:
+      calc(100% - 14px) calc(50% - 2px),
+      calc(100% - 9px) calc(50% - 2px);
+    background-size: 5px 5px, 5px 5px;
+  }
+  
+  /* Body padding adjustment */
+  body {
+    padding-top: 70px;
+  }
+  
+  /* Table container */
+  .table-container {
+    padding: 8px;
+    overflow-x: auto;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .search-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    position: sticky;
+    left: 0;
+    z-index: 3;
+  }
+
+  .search-input {
+    font-size: 12px;
+    padding: 7px 8px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .search-btn,
+  .clear-search-btn {
+    padding: 7px 9px;
+    font-size: 11px;
+    width: auto;
+    min-width: 76px;
+    box-sizing: border-box;
+  }
+
+  .clear-search-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .search-results-info {
+    font-size: 11px;
+    margin-bottom: 8px;
+    position: sticky;
+    left: 0;
+    z-index: 3;
+  }
+  
+  /* Crypto table */
+  .crypto-table {
+    min-width: 600px;
+    font-size: 11px;
+  }
+  
+  .crypto-table th,
+  .crypto-table td {
+    padding: 8px 5px;
+  }
+  
+  .crypto-table th {
+    font-size: 11px;
+  }
+  
+  .crypto-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .star {
+    font-size: 18px;
+  }
+  
+  /* Favorites section */
+  .favorites-section {
+    margin-bottom: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+  }
+  
+  .favorites-header {
+    padding: 0 5px;
+  }
+
+  .favorites-header-row {
+    gap: 6px;
+  }
+  
+  .favorites-header h3 {
+    font-size: 14px;
+  }
+
+  .favorites-view-toggle-btn {
+    font-size: 10px;
+    padding: 4px 6px;
+    max-width: 96px;
+  }
+  
+  /* Favorites grid - 5 columns for small phones */
+  .favorites-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+  }
+  
+  .favorite-card {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    min-height: 0 !important;
+    height: auto;
+    padding: 4px;
+    gap: 1px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    align-self: start;
+  }
+  
+  .favorite-icon {
+    width: 14px;
+    height: 14px;
+    margin-bottom: 1px;
+  }
+  
+  .favorite-name {
+    font-size: 6px;
+    line-height: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
+  }
+  
+  .favorite-symbol {
+    font-size: 6px;
+  }
+  
+  .favorite-price {
+    --favorite-price-min-size: 3px;
+    font-size: clamp(5px, 1.9vw, 7px);
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    text-align: center;
+  }
+  
+  .favorite-change {
+    font-size: 6px;
+    padding: 1px 2px;
+  }
+  
+  .favorite-rank {
+    width: 11px;
+    height: 11px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5px;
+    padding: 0;
+    top: 1px;
+    left: 1px;
+    line-height: 1;
+    border-radius: 2px;
+  }
+  
+  .remove-favorite-btn {
+    width: 10px;
+    height: 10px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8px;
+    line-height: 1;
+    top: 1px;
+    right: 1px;
+    border-radius: 2px;
+    padding: 0;
+  }
+  
+  /* Pagination */
+  .pagination-container {
+    padding: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .pagination-buttons {
+    display: flex;
+    gap: 1px !important;
+    align-items: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+  
+  .pagination-controls {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 1px;
+    width: 100%;
+    justify-content: center;
+    overflow-x: auto;
+  }
+  
+  .pagination-btn {
+    padding: 0.5px 1px;
+    font-size: 3px;
+    min-width: 12px;
+    max-width: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    line-height: 1;
+  }
+  
+  .page-btn {
+    padding: 4px 8px !important;
+    font-size: 10px !important;
+    min-width: 32px !important;
+    max-width: 45px !important;
+    line-height: 1.4 !important;
+    margin: 0 1px !important;
+    flex-shrink: 0;
+  }
+  
+  .dots {
+    font-size: 10px !important;
+    padding: 0 3px !important;
+  }
+  
+  .page-info {
+    font-size: 12px;
+    width: auto;
+    text-align: right;
+    order: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+  }
+
+  .page-info-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .jump-to-page {
+    width: 100%;
+    justify-content: center;
+    margin-top: 5px;
+    gap: 5px;
+  }
+  
+  .jump-to-page span {
+    font-size: 11px;
+  }
+  
+  .jump-input {
+    width: 60px;
+    padding: 5px 8px;
+    font-size: 11px;
+    height: 28px;
+  }
+  
+  .jump-btn {
+    padding: 5px 12px;
+    font-size: 11px;
+    height: 28px;
+  }
+  
+  /* Image container */
+  .center-image {
+    max-width: 80px !important;
+  }
+  
+  .privacy-link {
+    font-size: 11px;
+    margin-top: 0;
+  }
+  
+  /* Info Grid - Crypto Details */
+  .info-grid {
+    gap: 6px !important;
+    grid-template-columns: 1fr !important;
+  }
+  
+  .info-item {
+    padding: 6px !important;
+    gap: 3px !important;
+    border-radius: 4px !important;
+  }
+  
+  .info-label {
+    font-size: 8px !important;
+    letter-spacing: 0.3px !important;
+  }
+  
+  .info-value {
+    font-size: 11px !important;
+  }
+  
+  .custom-tooltip {
+    padding: 4px 6px !important;
+    font-size: 8px !important;
+  }
+  
+  /* Terms & Conditions Modal */
+  .modal-title {
+    font-size: 20px;
+    padding: 15px 20px 10px 20px;
+  }
+  
+  .modal-body {
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+  
+  .terms-content h3 {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+  
+  .terms-content p,
+  .terms-content li {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .modal-close {
+    font-size: 24px;
+    width: 32px;
+    height: 32px;
+    top: 12px;
+    right: 12px;
+  }
+  
+  .terms-accept-btn,
+  .accept-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    margin-top: 15px;
+    min-width: 150px;
+  }
+  
+  .modal-footer {
+    padding: 15px 20px;
+  }
+  
+  /* Override for Terms/Privacy modals - smaller on mobile phones */
+  .modal-overlay:has(.modal-title) {
+    padding: 15px !important;
+    align-items: center;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-content {
+    max-height: 80vh !important;
+    max-height: 80dvh !important;
+    height: auto !important;
+    max-width: 90% !important;
+    width: auto !important;
+    border-radius: 12px !important;
+    margin: 0 !important;
+  }
+  
+  /* Reduce padding inside modal on mobile */
+  .modal-overlay:has(.modal-title) .modal-title {
+    padding: 12px 15px 8px 15px;
+    font-size: 18px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-body {
+    padding: 12px 15px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-body p,
+  .modal-overlay:has(.modal-title) .modal-body li {
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-body h3 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-footer {
+    padding: 12px 15px;
+  }
+  
+  /* Export Modal */
+  .export-modal {
+    max-width: 95%;
+    border-radius: 12px;
+  }
+  
+  .export-modal-header {
+    padding: 18px 20px;
+  }
+  
+  .export-modal-header h2 {
+    font-size: 1.2rem;
+  }
+  
+  .close-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 1.5rem;
+  }
+  
+  .export-modal-content {
+    padding: 20px;
+  }
+  
+  .export-section {
+    margin-bottom: 20px;
+  }
+  
+  .export-label {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+  }
+  
+  .export-dropdown,
+  .format-option {
+    font-size: 14px;
+    padding: 10px;
+  }
+  
+  .export-btn-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .export-download-btn,
+  .export-cancel-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+  
+  /* Loading & Error states */
+  .loading,
+  .error {
+    font-size: 14px;
+    padding: 15px;
+  }
+  
+  /* Info banner */
+  .info-banner {
+    font-size: 12px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+  }
+}
+
+/* ====================
+   EXTRA SMALL PHONES
+   (max-width: 360px)
+   ==================== */
+@media screen and (max-width: 360px) {
+  /* Navbar */
+  .navbar .brand {
+    font-size: 20px;
+  }
+  
+  .navbar .sub-brand {
+    font-size: 11px;
+  }
+  
+  .currency-dropdown,
+  .export-btn {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  .currency-dropdown {
+    padding-right: 28px;
+    background-position:
+      calc(100% - 14px) calc(50% - 2px),
+      calc(100% - 9px) calc(50% - 2px);
+    background-size: 5px 5px, 5px 5px;
+  }
+  
+  /* Favorites - keep compact 5-column cards without stretch */
+  .favorite-card {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    min-height: 0 !important;
+    height: auto;
+    padding: 3px;
+    align-self: start;
+  }
+  
+  .favorite-icon {
+    width: 12px;
+    height: 12px;
+  }
+  
+  .favorite-name {
+    font-size: 6px;
+  }
+  
+  .favorite-price {
+    --favorite-price-min-size: 4px;
+    font-size: clamp(9px, 3.2vw, 11px);
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .favorite-change {
+    font-size: 9px;
+  }
+
+  .favorite-rank {
+    width: 14px;
+    height: 14px;
+    font-size: 7px;
+    border-radius: 2px;
+  }
+
+  .remove-favorite-btn {
+    width: 14px;
+    height: 14px;
+    font-size: 10px;
+    border-radius: 2px;
+  }
+  
+  /* Table */
+  .crypto-table {
+    min-width: 550px;
+    font-size: 10px;
+  }
+  
+}
+
+/* ====================
+   LANDSCAPE MODE
+   For phones in landscape
+   ==================== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  /* Reduce navbar height in landscape */
+  .navbar {
+    min-height: 60px;
+    padding: 8px 15px;
+  }
+  
+  .navbar .brand {
+    font-size: 18px;
+  }
+  
+  .navbar .sub-brand {
+    font-size: 11px;
+  }
+  
+  body {
+    padding-top: 70px;
+  }
+  
+  /* Modal takes full screen */
+  .modal-content:not(.crypto-modal-content) {
+    max-height: 95vh !important;
+  }
+  
+  /* Terms modal in landscape - full screen */
+  .modal-overlay:has(.modal-title) {
+    padding: 0 !important;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-content {
+    max-height: 100vh !important;
+    max-height: 100dvh !important;
+    height: 100% !important;
+    border-radius: 0 !important;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-title {
+    padding: 8px 12px 6px 12px;
+    font-size: 16px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-body {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-footer {
+    padding: 8px 12px;
+  }
+  
+  /* Compact favorites in landscape */
+  .favorite-card {
+    min-height: 100px;
+  }
+  
+  /* Compact pagination */
+  .pagination-container {
+    padding: 8px;
+  }
+}
+
+/* ====================
+   SHORT SCREENS
+   For devices with limited height
+   ==================== */
+@media screen and (max-height: 600px) {
+  /* Terms modal - full screen on short screens */
+  .modal-overlay:has(.modal-title) {
+    padding: 0 !important;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-content {
+    max-height: 100vh !important;
+    max-height: 100dvh !important;
+    height: 100% !important;
+    border-radius: 0 !important;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-title {
+    padding: 10px 12px 8px 12px;
+    font-size: 17px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-body {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  
+  .modal-overlay:has(.modal-title) .modal-footer {
+    padding: 10px 12px;
+  }
+  
+  .modal-overlay:has(.modal-title) .accept-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+/* ====================
+   PRINT STYLES
+   For exporting/printing
+   ==================== */
+@media print {
+  .navbar,
+  .pagination-container,
+  .export-btn,
+  .modal-overlay,
+  .star,
+  .remove-favorite-btn {
+    display: none !important;
+  }
+  
+  body {
+    padding-top: 0;
+    background-color: white;
+  }
+  
+  .table-container {
+    overflow: visible;
+  }
+  
+  .crypto-table {
+    font-size: 10px;
+  }
+}

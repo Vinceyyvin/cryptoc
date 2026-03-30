@@ -1,0 +1,380 @@
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #2C3E50;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 750px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.crypto-modal-content {
+  max-width: 750px;
+}
+
+/* Close Button */
+.modal-close-btn {
+  position: absolute;
+  top: 40px;
+  right: 25px;
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  z-index: 10;
+}
+
+.modal-close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Modal Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  padding-right: 40px;
+  border-bottom: 2px solid #566573;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.crypto-modal-header {
+  align-items: flex-start;
+}
+
+.crypto-info-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.modal-crypto-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+}
+
+.crypto-title h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+}
+
+.crypto-symbol {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.crypto-meta {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.crypto-rank {
+  background-color: #16213e;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.crypto-change {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.crypto-change.positive {
+  background-color: rgba(76, 175, 80, 0.2);
+  color: #4CAF50;
+}
+
+.crypto-change.negative {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.crypto-price {
+  text-align: right;
+}
+
+.price-label {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 5px;
+}
+
+.price-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+}
+
+/* Modal Sections */
+.modal-section {
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: white;
+  border-left: 4px solid #4CAF50;
+  padding-left: 12px;
+}
+
+.performance-chart {
+  width: 100%;
+  height: 350px;
+  min-height: 350px;
+}
+
+.crypto-performance-chart {
+  width: 100%;
+}
+
+/* Info Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.info-item {
+  background-color: #16213e;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid #566573;
+}
+
+.info-label {
+  font-size: 13px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.info-value.positive {
+  color: #4CAF50;
+}
+
+.info-value.negative {
+  color: #f44336;
+}
+
+/* Custom Tooltip */
+.custom-tooltip {
+  background-color: #16213e;
+  border: 1px solid #566573;
+  padding: 10px 15px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.custom-tooltip .label {
+  color: #aaa;
+  font-size: 12px;
+  margin: 0 0 4px 0;
+  text-transform: uppercase;
+}
+
+.custom-tooltip .value {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Scrollbar Styling */
+.modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal-content::-webkit-scrollbar-track {
+  background: #16213e;
+  border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+  background: #566573;
+  border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+  background: #6c7a89;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .crypto-modal-content {
+    padding: 24px;
+    width: min(95vw, 750px);
+    max-width: min(95vw, 750px);
+    max-height: 85vh;
+  }
+
+  .crypto-modal-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .crypto-price {
+    text-align: left;
+  }
+
+  .crypto-title h2 {
+    font-size: 24px;
+  }
+
+  .price-value {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-overlay {
+    align-items: center;
+    padding: 20px;
+  }
+
+  .crypto-modal-content {
+    width: min(95vw, 750px);
+    max-width: min(95vw, 750px);
+    max-height: 85vh;
+    padding: 24px;
+    border-radius: 12px;
+  }
+
+  .modal-close-btn {
+    top: 20px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+  }
+
+  .crypto-modal-header {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    gap: 10px;
+  }
+
+  .crypto-info-header {
+    gap: 10px;
+    width: 100%;
+  }
+
+  .crypto-modal-content .modal-crypto-icon {
+    width: 34px;
+    height: 34px;
+    padding: 4px;
+  }
+
+  .crypto-modal-content .crypto-title {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .crypto-modal-content .crypto-title h2 {
+    font-size: 18px;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  .crypto-modal-content .crypto-symbol {
+    font-size: 12px;
+  }
+
+  .crypto-modal-content .crypto-meta {
+    gap: 8px;
+  }
+
+  .crypto-modal-content .crypto-rank {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .crypto-modal-content .crypto-change {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .crypto-modal-content .crypto-price {
+    width: 100%;
+  }
+
+  .crypto-modal-content .price-label {
+    font-size: 10px;
+  }
+
+  .crypto-modal-content .price-value {
+    font-size: 24px;
+  }
+
+  .custom-tooltip {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .crypto-modal-content {
+    padding: 20px;
+  }
+
+  .crypto-modal-content .crypto-title h2 {
+    font-size: 18px;
+  }
+
+  .crypto-modal-content .price-value {
+    font-size: 22px;
+  }
+}
